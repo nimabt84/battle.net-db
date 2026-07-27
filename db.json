@@ -1,0 +1,62 @@
+{
+    "firstSlider":[
+        {
+            "id":"1",
+            "imgBack":"./assets/img/100.jpg",
+            "altBack":"img-1",
+            "img":"./assets/img/101.avif",
+            "alt":"imh-2",
+            "info":" Celebrate BlizzCon 2026 with the BlizzCon Ultimate Collection! "
+        },
+        {
+            "id":"2",
+            "imgBack":"./assets/img/101.avif",
+            "altBack":"img-1",
+            "img":"./assets/img/103.avif",
+            "alt":"img-2",
+            "info":" Get this mount and pet with the purchase of a 6-month subscription! "
+        },
+        {
+            "id":"3",
+            "imgBack":"./assets/img/104.avif",
+            "altBack":"img-1",
+            "img":"./assets/img/105.png",
+            "alt":"img-2",
+            "info":" Begin your breakout with the Tavern Pass today! "
+        },
+        {
+            "id":"4",
+            "imgBack":"./assets/img/106.avif",
+            "altBack":"img-1",
+            "img":"./assets/img/107.avif",
+            "alt":"img-2",
+            "info":" Get Open Beta Early Access and Campaign Early Access, starting October 16  "
+        },
+        {
+            "id":"5",
+            "imgBack":"./assets/img/110.avif",
+            "altBack":"img-1",
+            "img":"./assets/img/109.webp",
+            "alt":"img-2",
+            "info":" Start the season with the new Warlock or Paladin class "
+        },
+        {
+            "id":"6",
+            "imgBack":"./assets/img/111.avif",
+            "altBack":"img-1",
+            "img":"./assets/img/112.webp",
+            "alt":"img-2",
+            "info":" Season 05 is live. Get the new BlackCell Pack. "
+        },
+        {
+            "id":"7",
+            "imgBack":"./assets/img/113.png",
+            "altBack":"img-1",
+            "img":"./assets/img/114.avif",
+            "alt":"img-2",
+            "info":" Get the complete Mythic World Forger Mauga Hero Skin! "
+        }
+        
+
+    ]
+}
