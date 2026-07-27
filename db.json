@@ -56,7 +56,91 @@
             "alt":"img-2",
             "info":" Get the complete Mythic World Forger Mauga Hero Skin! "
         }
-        
-
+    ],
+    "recommended":[
+        {
+            "id":"1",
+            "img":"./assets/img/200.avif",
+            "alt":"img-1",
+            "title":"World of Warcraft®: Midnight",
+            "info":"Midnight is here. Jump straight into fight against the Void with an enhanced Level 80 boost, included with Midnight.",
+            "notis":"Massively Multiplayer RPG",
+            "price":"From US$49.99"
+        },
+        {
+            "id":"2",
+            "img":"./assets/img/201.webp",
+            "alt":"img-1",
+            "title":"World of Warcraft®: Subscription",
+            "notis":"Subscriptions",
+            "price":"From US$12.99/month"
+        },
+        {
+            "id":"3",
+            "img":"./assets/img/202.jpg",
+            "alt":"img-1",
+            "title":"Diablo® IV: Lord of Hatred - Ultimate Edition",
+            "info":"New expansion available now! Continue the fight against Mephisto with a new campaign, new region, and 2 new classes.",
+            "notis":"Action RPG",
+            "price":" US$89.99"
+        },
+        {
+            "id":"4",
+            "img":"./assets/img/203.webp",
+            "alt":"img-1",
+            "title":"Pack of 7200 Eternal Orbs",
+            "notis":"In-Game Content",
+            "price":"US$99.99"
+        },
+        {
+            "id":"5",
+            "img":"./assets/img/204.webp",
+            "alt":"img-1",
+            "title":"Call of Duty®: Black Ops 7",
+            "info":"Unleash the Arsenal in Season 05",
+            "notis":"Action Shooter",
+            "price":"US$69.99"
+        },
+        {
+            "id":"6",
+            "img":"./assets/img/205.avif",
+            "alt":"img-1",
+            "title":"Overwatch®",
+            "notis":"Team-Based Action Game",
+            "price":"Play For Free"
+        },
+        {
+            "id":"7",
+            "img":"./assets/img/206.jpg",
+            "alt":"img-1",
+            "title":"Hearthstone®",
+            "notis":"Strategy Card Game",
+            "price":"Play For Free"
+        },
+        {
+            "id":"8",
+            "img":"./assets/img/207.webp",
+            "alt":"img-1",
+            "title":"Level 85 Character Boost (Progression)",
+            "notis":"Progression Game Services",
+            "price":"US$60.00"
+        },
+        {
+            "id":"9",
+            "img":"./assets/img/208.avif",
+            "alt":"img-1",
+            "title":"Enhanced Level 80 Character Boost",
+            "notis":"Game Services",
+            "price":"From US$60.00"
+        },
+        {
+            "id":"10",
+            "img":"./assets/img/209.avif",
+            "alt":"img-1",
+            "title":"World of Warcraft®: Free Trial",
+            "info":"Play free up to level 20!",
+            "notis":"Massively Multiplayer RPG",
+            "price":"Play For Free"
+        }
     ]
 }
