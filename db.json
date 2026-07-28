@@ -57,7 +57,7 @@
             "info":" Get the complete Mythic World Forger Mauga Hero Skin! "
         }
     ],
-    "recommended":[
+    "Recommended":[
         {
             "id":"1",
             "img":"./assets/img/200.avif",
@@ -548,6 +548,131 @@
             "title":"World of Warcraft®: Subscription",
             "notis":"Subscriptions",
             "price":"From US$12.99/month"
+        }
+    ],
+    "card1d":[
+        {
+            "id":1,
+            "image":"./assets/img/wow-ctg1.webp",
+            "alt":"img1",
+            "title":"Play free up to level 20!",
+            "class":"Massively Multiplayer RPG",
+            "price":"Play For Free"
+        }
+    ],
+    "card2d":[
+        {
+            "id":1,
+            "image":"./assets/img/wow-ctg1.webp",
+            "alt":"img1",
+            "title":"Play free up to level 20!",
+            "class":"Massively Multiplayer RPG",
+            "price":"Play For Free"
+        }
+    ],
+    "card3d":[
+        {
+            "id":1,
+            "image":"./assets/img/wow-ctg1.webp",
+            "alt":"img1",
+            "title":"Play free up to level 20!",
+            "class":"Massively Multiplayer RPG",
+            "price":"Play For Free"
+        }
+    ],
+    "card4d":[
+        {
+            "id":1,
+            "image":"./assets/img/wow-ctg1.webp",
+            "alt":"img1",
+            "title":"Play free up to level 20!",
+            "class":"Massively Multiplayer RPG",
+            "price":"Play For Free"
+        }
+    ]
+    ,
+    "card5d":[
+        {
+            "id":1,
+            "image":"./assets/img/wow-ctg1.webp",
+            "alt":"img1",
+            "title":"Play free up to level 20!",
+            "class":"Massively Multiplayer RPG",
+            "price":"Play For Free"
+        }
+    ]
+    ,
+    "card6d":[
+        {
+            "id":1,
+            "image":"./assets/img/wow-ctg1.webp",
+            "alt":"img1",
+            "title":"Play free up to level 20!",
+            "class":"Massively Multiplayer RPG",
+            "price":"Play For Free"
+        },
+         {
+            "id":1,
+            "image":"./assets/img/wow-ctg1.webp",
+            "alt":"img1",
+            "title":"Play free up to level 20!",
+            "class":"Massively Multiplayer RPG",
+            "price":"Play For Free"
+        },
+         {
+            "id":1,
+            "image":"./assets/img/wow-ctg1.webp",
+            "alt":"img1",
+            "title":"Play free up to level 20!",
+            "class":"Massively Multiplayer RPG",
+            "price":"Play For Free"
+        },
+         {
+            "id":1,
+            "image":"./assets/img/wow-ctg1.webp",
+            "alt":"img1",
+            "title":"Play free up to level 20!",
+            "class":"Massively Multiplayer RPG",
+            "price":"Play For Free"
+        },
+         {
+            "id":1,
+            "image":"./assets/img/wow-ctg1.webp",
+            "alt":"img1",
+            "title":"Play free up to level 20!",
+            "class":"Massively Multiplayer RPG",
+            "price":"Play For Free"
+        },
+         {
+            "id":1,
+            "image":"./assets/img/wow-ctg1.webp",
+            "alt":"img1",
+            "title":"Play free up to level 20!",
+            "class":"Massively Multiplayer RPG",
+            "price":"Play For Free"
+        },
+         {
+            "id":1,
+            "image":"./assets/img/wow-ctg1.webp",
+            "alt":"img1",
+            "title":"Play free up to level 20!",
+            "class":"Massively Multiplayer RPG",
+            "price":"Play For Free"
+        }, {
+            "id":1,
+            "image":"./assets/img/wow-ctg1.webp",
+            "alt":"img1",
+            "title":"Play free up to level 20!",
+            "class":"Massively Multiplayer RPG",
+            "price":"Play For Free"
+        },
+         {
+            "id":1,
+            "image":"./assets/img/wow-ctg1.webp",
+            "alt":"img1",
+            "title":"Play free up to level 20!",
+            "class":"Massively Multiplayer RPG",
+            "price":"Play For Free"
         }
     ]
 }
